@@ -1,0 +1,12 @@
+# AI 文档助手 依赖清单
+# 安装: pip install -r requirements.txt
+# 说明: sentence-transformers 会连带安装 torch(约2GB)，首次安装较慢属正常
+
+openai>=1.0.0
+python-docx>=0.8.11
+pypdf>=3.0.0
+openpyxl>=3.0.0
+python-pptx>=0.6.21
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.0
+numpy>=1.21.0
